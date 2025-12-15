@@ -1,0 +1,24 @@
+# Deep Learning
+torch>=2.0.0
+numpy>=1.24.0
+
+# RL Environment
+gymnasium>=0.29.0
+
+# Transformer utilities
+einops>=0.7.0
+
+# Logging & Visualization
+tensorboard>=2.14.0
+matplotlib>=3.7.0
+tqdm>=4.65.0
+rich>=13.0.0
+
+# Web Application
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+python-multipart>=0.0.6
+websockets>=12.0
+
+# Optional: GUI
+pygame>=2.5.0
